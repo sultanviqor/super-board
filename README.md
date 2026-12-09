@@ -11,7 +11,7 @@ Download `skill-map/index.html` and open it in a browser, or run `python -m http
 
 ## Features
 
-- 27 skill nodes, 36 core relationships and 16 views, including two project-specific maps with their own conditional edges.
+- 27 skill nodes, 36 core relationships and 17 views, including project-specific and visual-design maps with their own conditional edges.
 - Each skill includes What it is, When to use, How it works, When NOT to use, prerequisites, expected output, a usage example, an expected sequence, related skills and a direct link to the official SKILL.md.
 - Search by skill name or situation. Pan, zoom, fit, focus on a node, filter related nodes, and switch between light and dark themes.
 - Orthogonal connectors use straight horizontal and vertical segments, dedicated tracks in column and row gutters, and separate ports to reduce clutter.
@@ -23,6 +23,13 @@ Download `skill-map/index.html` and open it in a browser, or run `python -m http
 - [Existing Project](https://sultanviqor.github.io/super-board/skill-map/#view=existing-project&node=ask-matt): small feature, large feature, hard bug, incoming backlog, or architecture improvement.
 
 Each project view includes prerequisites, an example project, selectable workflow paths, clickable skill steps, conditional connectors and guidance on which steps are optional or invoked by other skills. These are teaching routes based on v1.3.2, not new skills or mandatory sequences.
+
+## Visual design / UI-UX
+
+- [Visual Design workflow](https://sultanviqor.github.io/super-board/skill-map/#view=visual-design&node=prototype): fresh UI, existing-page redesign, large redesign, or focused prototype.
+- The /prototype detail includes a UI design playbook based on [official UI.md](https://github.com/mattpocock/skills/blob/v1.3.2/skills/engineering/prototype/UI.md), plus an interactive three-variant dashboard example with feedback and selection controls.
+- The demonstration is educational, with illustrative data and local in-page decisions. It does not execute an agent or generate a new production design.
+- Preserve experimental variants on a throwaway branch, link the source from the implementation issue, and build only the validated design properly for production.
 
 ## GitHub Pages
 
@@ -39,4 +46,4 @@ Under **Settings → Pages**, deploy from the **main** branch, **/ (root)**. The
 
 ## Verification
 
-All 27 nodes, 16 views and deep links were exercised using a simulated DOM. JavaScript syntax, field coverage and edge endpoints were checked. All 177 connector paths across the views were checked for orthogonal segments and card intersections; no intersections were found. Browser visual testing and the live deployment of this revision have not been independently verified.
+All 27 nodes, 17 views and deep links were exercised using a simulated DOM. JavaScript syntax, field coverage and edge endpoints were checked. All 202 connector paths across the views were checked for orthogonal segments and card intersections; no intersections were found. Browser visual testing and the live deployment of this revision have not been independently verified.
