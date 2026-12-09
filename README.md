@@ -1,32 +1,35 @@
 # Matt Pocock — Super Board
 
-Peta belajar interaktif berbahasa Indonesia, khusus 27 skill pada katalog utama Matt Pocock **v1.3.2** (snapshot penelitian 9 Desember 2026). Tidak menjalankan agent atau skill; ini alat navigasi pembelajaran.
+An interactive English-language learning map covering the 27 skills in Matt Pocock's main catalog at **v1.3.2** (research snapshot: December 9, 2026). This is a learning and navigation aid, not a tool that executes agents or skills.
 
-## Buka board
-- [Skill map](skill-map/index.html) — file HTML self-contained, tanpa build atau CDN.
-- [GitHub Pages (setelah diaktifkan)](https://sultanviqor.github.io/super-board/skill-map/#view=ask-matt&node=to-spec)
+## Open the board
 
-Unduh `skill-map/index.html` lalu buka langsung di browser, atau jalankan `python -m http.server 8000` dari root repo dan buka `http://localhost:8000/skill-map/`.
+- [Live GitHub Pages site](https://sultanviqor.github.io/super-board/skill-map/#view=ask-matt&node=to-spec)
+- [Self-contained HTML file](skill-map/index.html) — no build or CDN dependencies.
 
-### Publikasikan GitHub Pages
-1. Buka [Settings → Pages](https://github.com/sultanviqor/super-board/settings/pages).
-2. Pilih **Deploy from a branch**.
-3. Pilih branch **main**, folder **/ (root)**, lalu Save.
-4. Setelah deployment sukses, buka URL GitHub Pages di atas.
+Download `skill-map/index.html` and open it in a browser, or run `python -m http.server 8000` from the repository root and visit `http://localhost:8000/skill-map/`.
 
-## Navigasi
-- 27 node, 36 hubungan, 14 views (termasuk Ask Matt, semua skill, 6 kategori, 6 alur situasional lainnya).
-- Klik node untuk What it is, When to use, How it works, When NOT to use, input, expected output, contoh prompt, expected sequence, relasi dan link SKILL.md.
-- Cari skill berdasarkan nama atau situasi; drag kanvas, zoom, fit, fokus node, filter relasi; tema terang/gelap.
-- URL hash mendukung deep link, misalnya `#view=ask-matt&node=to-spec`.
+## Features
 
-## Batasan dan sumber
-- [Source of truth: Matt Pocock skills v1.3.2](https://github.com/mattpocock/skills/tree/v1.3.2), [AI Hero](https://www.aihero.dev/skills).
-- 27 skill engineering/productivity dari katalog utama; folder misc dan in-progress di luar lingkup.
-- Contoh kupon/checkout dan sequence adalah ilustrasi pedagogis; bukan transkrip verbatim, log nyata, atau janji output deterministik. Sebagian transkrip video penelitian tidak tersedia.
-- Hubungan alur/opsi adalah panduan penggunaan bersyarat; garis panggilan menandai dependency skill. Tidak semua langkah wajib. Tidak ada aturan jumlah tiket khusus EricTechPro.
-- Desain terinspirasi [EricTechPro super-board](https://github.com/erictechpro/super-board) (MIT); implementasi web dibuat mandiri, tidak memasukkan skill/lane eksternal dari repo tersebut.
-- Snapshot dibekukan untuk menghindari skill hell. Update hanya jika ada kebutuhan nyata.
+- 27 skill nodes, 36 relationships and 14 views.
+- Each skill includes What it is, When to use, How it works, When NOT to use, prerequisites, expected output, a usage example, an expected sequence, related skills and a direct link to the official SKILL.md.
+- Search by skill name or situation. Pan, zoom, fit, focus on a node, filter related nodes, and switch between light and dark themes.
+- Orthogonal connectors use straight horizontal and vertical segments, dedicated tracks in column and row gutters, and separate ports to reduce clutter.
+- Deep links use URL hashes, such as `#view=ask-matt&node=to-spec`.
 
-## Pemeriksaan
-Data telah diperiksa untuk 27 ID unik, field lengkap, minimal 4 langkah contoh per skill, dan validitas endpoint edge/view. Sintaks JavaScript telah diparse. Uji visual browser dan deployment Pages belum diverifikasi.
+## GitHub Pages
+
+Under **Settings → Pages**, deploy from the **main** branch, **/ (root)**. The site updates when new commits are deployed.
+
+## Scope and sources
+
+- [Source of truth: Matt Pocock skills v1.3.2](https://github.com/mattpocock/skills/tree/v1.3.2) and [AI Hero](https://www.aihero.dev/skills).
+- The 27 engineering and productivity skills from the main catalog are included. Miscellaneous and in-progress skills are excluded.
+- The coupon/checkout examples and sequences are illustrative teaching scenarios, not verbatim transcripts, actual execution logs, or promises of deterministic output. Some research video transcripts were unavailable.
+- Flow and option connectors are conditional guidance. Invocation connectors denote skill dependencies. Not all steps are mandatory, and no EricTechPro-specific ticket count limits are imposed.
+- Inspired by [EricTechPro super-board](https://github.com/erictechpro/super-board) (MIT). This is an independent web implementation without that repository's external skills or execution lanes.
+- The snapshot is pinned to avoid skill hell. Update only for a genuine need.
+
+## Verification
+
+All 27 nodes, 14 views and deep links were exercised using a simulated DOM. JavaScript syntax, field coverage and edge endpoints were checked. All 121 connector paths across the views were checked for orthogonal segments and card intersections; no intersections were found. Browser visual testing and the live deployment of this revision have not been independently verified.
