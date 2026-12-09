@@ -11,11 +11,18 @@ Download `skill-map/index.html` and open it in a browser, or run `python -m http
 
 ## Features
 
-- 27 skill nodes, 36 relationships and 14 views.
+- 27 skill nodes, 36 core relationships and 16 views, including two project-specific maps with their own conditional edges.
 - Each skill includes What it is, When to use, How it works, When NOT to use, prerequisites, expected output, a usage example, an expected sequence, related skills and a direct link to the official SKILL.md.
 - Search by skill name or situation. Pan, zoom, fit, focus on a node, filter related nodes, and switch between light and dark themes.
 - Orthogonal connectors use straight horizontal and vertical segments, dedicated tracks in column and row gutters, and separate ports to reduce clutter.
 - Deep links use URL hashes, such as `#view=ask-matt&node=to-spec`.
+
+## Project workflows
+
+- [Fresh Project](https://sultanviqor.github.io/super-board/skill-map/#view=fresh-project&node=setup-matt-pocock-skills): first small feature, large uncertain product, clear multi-session build, or prototype detour.
+- [Existing Project](https://sultanviqor.github.io/super-board/skill-map/#view=existing-project&node=ask-matt): small feature, large feature, hard bug, incoming backlog, or architecture improvement.
+
+Each project view includes prerequisites, an example project, selectable workflow paths, clickable skill steps, conditional connectors and guidance on which steps are optional or invoked by other skills. These are teaching routes based on v1.3.2, not new skills or mandatory sequences.
 
 ## GitHub Pages
 
@@ -32,4 +39,4 @@ Under **Settings → Pages**, deploy from the **main** branch, **/ (root)**. The
 
 ## Verification
 
-All 27 nodes, 14 views and deep links were exercised using a simulated DOM. JavaScript syntax, field coverage and edge endpoints were checked. All 121 connector paths across the views were checked for orthogonal segments and card intersections; no intersections were found. Browser visual testing and the live deployment of this revision have not been independently verified.
+All 27 nodes, 16 views and deep links were exercised using a simulated DOM. JavaScript syntax, field coverage and edge endpoints were checked. All 177 connector paths across the views were checked for orthogonal segments and card intersections; no intersections were found. Browser visual testing and the live deployment of this revision have not been independently verified.
